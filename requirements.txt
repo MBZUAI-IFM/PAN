@@ -1,0 +1,21 @@
+# Tested versions (see docs/environment.md). Same pins as pyproject.toml.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.52.4
+diffusers==0.33.1
+peft==0.15.2
+xfuser==0.4.3.post3
+yunchang==0.6.3.post1
+einops==0.8.2
+ftfy==6.3.1
+regex==2024.11.6
+qwen-vl-utils==0.0.14
+mediapy==1.2.4
+Pillow==12.0.0
+numpy==2.3.5
+PyYAML==6.0.3
+tqdm==4.67.1
+safetensors==0.7.0
+accelerate==1.12.0
+# flash-attn must be built against the installed torch (CUDA 12.8):
+#   pip install flash-attn==2.8.3 --no-build-isolation

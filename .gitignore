@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+models/
+outputs/
+*.mp4
+!examples/data_sample/*.mp4

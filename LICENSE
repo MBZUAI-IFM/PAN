@@ -1,0 +1,61 @@
+Reviewer Evaluation License for Confidential Peer Review
+
+This Reviewer Evaluation License (“License”) governs access to and use of the software, example data, documentation, and related materials provided in connection with the confidential peer review of the manuscript entitled “PAN: A world model for general, actionable, and long-horizon world simulation” (the “Manuscript”).
+
+1. Licensor
+This License is granted by [LICENSOR NAME OR “the authors/institution”] (“Licensor”).
+
+2. Licensed Materials
+The “Licensed Materials” means the inference software, scripts, example data, documentation, and any related materials provided by Licensor for purposes of manuscript evaluation. For clarity, the Licensed Materials do not include any training code, full training pipeline, full training dataset, model weights unless expressly included, or any other materials not specifically provided.
+
+3. Limited License Grant
+Subject to the terms of this License, Licensor grants the recipient a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to access, install, and use the Licensed Materials solely for the purpose of confidential editorial assessment and peer review of the Manuscript.
+
+4. Permitted Use
+The recipient may:
+a. run the Licensed Materials internally for evaluation of the Manuscript;
+b. make a reasonable number of copies strictly necessary for such evaluation; and
+c. make minimal internal modifications strictly necessary to execute or test the Licensed Materials for review purposes, provided that such modifications are not distributed or used for any other purpose.
+
+5. Restrictions
+Except as expressly permitted above, the recipient shall not:
+a. copy, distribute, sublicense, lend, sell, assign, or otherwise transfer the Licensed Materials to any third party;
+b. post, publish, upload, or otherwise make the Licensed Materials available publicly or to any person not directly involved in the confidential editorial or peer-review process;
+c. use the Licensed Materials for any commercial purpose;
+d. use the Licensed Materials for research, product development, benchmarking publication, model training, service provision, or any purpose other than confidential peer review of the Manuscript;
+e. remove, obscure, or alter any copyright, confidentiality, attribution, or proprietary notices;
+f. attempt to derive or reconstruct any training dataset, training pipeline, or undisclosed model components from the Licensed Materials, except to the limited extent strictly necessary to evaluate the Manuscript; or
+g. disclose any non-public information contained in the Licensed Materials except as required within the confidential editorial and peer-review process.
+
+6. Confidentiality
+The Licensed Materials are confidential and proprietary. The recipient shall use reasonable care to protect the confidentiality of the Licensed Materials and shall disclose them only to editors, journal staff, and reviewers directly participating in the confidential review of the Manuscript and bound by comparable confidentiality obligations.
+
+7. Ownership
+The Licensed Materials are licensed, not sold. All right, title, and interest in and to the Licensed Materials, and all intellectual property rights therein, remain with Licensor and its licensors. No rights are granted except as expressly stated in this License.
+
+8. No Obligation to Release Additional Materials
+Nothing in this License obligates Licensor to provide any updates, support, maintenance, training code, full datasets, source materials beyond those supplied, or any public release of the Licensed Materials.
+
+9. Term and Termination
+This License begins when the recipient receives access to the Licensed Materials and ends automatically upon the earliest of:
+a. completion of the peer-review and editorial process for the Manuscript;
+b. withdrawal, rejection, or final disposition of the Manuscript;
+c. written notice of termination by Licensor; or
+d. breach of this License by the recipient.
+
+Upon termination, the recipient shall cease all use of the Licensed Materials and delete or destroy all copies in their possession or control, except to the limited extent retention is required by journal policy, internal recordkeeping obligations, or applicable law, in which case the retained copy shall remain subject to this License.
+
+10. No Warranty
+The Licensed Materials are provided “as is” and “as available,” without warranties of any kind, whether express, implied, statutory, or otherwise, including without limitation any warranties of accuracy, performance, merchantability, fitness for a particular purpose, non-infringement, or that the Licensed Materials will be error-free or uninterrupted.
+
+11. Limitation of Liability
+To the maximum extent permitted by law, Licensor shall not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of data, profits, revenue, or goodwill, arising out of or related to this License or the use of the Licensed Materials.
+
+12. No Implied Rights; No Waiver
+No failure or delay by Licensor in enforcing this License shall operate as a waiver. Any rights not expressly granted are reserved by Licensor.
+
+13. Governing Law
+This License shall be governed by the laws of [JURISDICTION], without regard to conflict-of-law principles.
+
+14. Entire Agreement
+This License constitutes the entire agreement with respect to the Licensed Materials for peer-review use and supersedes any prior or contemporaneous understandings on that subject.

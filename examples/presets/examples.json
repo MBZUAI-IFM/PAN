@@ -1,0 +1,44 @@
+[
+  {
+    "name": "rare_1_box_falls",
+    "image": "rare_1_box_falls.png",
+    "actions": [
+      "FPS-20 A dashcam view of a car driving on a three-lane highway under a clear blue sky. In the center lane ahead, a white cargo truck is carrying stacked boxes and goods on its roof, some of which are visibly leaning to one side. The road is smooth and traffic is moderate. Suddenly, a large cardboard box on top of the truck slips off and tumbles backward onto the highway. The box hits the pavement and bounces slightly, landing in the middle lane directly ahead of the viewer’s car. Drivers begin to brake and swerve to avoid the obstacle."
+    ]
+  },
+  {
+    "name": "rare_2_doors_open",
+    "image": "rare_2_doors_open.png",
+    "actions": [
+      "FPS-20 A first-person view from inside a car driving on a clear highway during the day. A large white box truck is ahead, slightly to the right, driving steadily. The sky is clear, road is empty, and everything seems calm. Suddenly, the rear doors of the white truck swing open. Boxes and large packages fall out of the truck onto the highway, scattering across the lanes. The scene becomes chaotic as debris hits the ground and the car in front prepares to swerve."
+    ]
+  },
+  {
+    "name": "rare_3_rock_crash",
+    "image": "rare_3_rock_crash.png",
+    "actions": [
+      "FPS-20 A first-person view from inside a sports car driving along a foggy mountain road. The windshield is slightly fogged, visibility is very low, and the road is wet. A red car is barely visible ahead through the dense fog. Suddenly, a large rock rolls down from the  hillside and into the red car in front. The car explodes into flames, with smoke and debris filling the road. The driver reacts with shock, gripping the wheel and slamming the brakes as the flames spread in the fog."
+    ]
+  },
+  {
+    "name": "mars_arm_deploy_self_inspection",
+    "image": "mars_arm_deploy_self_inspection.png",
+    "actions": [
+      "FPS-20 Robotic arm moves from stowed to fully deployed, swinging turret toward hazcam.",
+      "FPS-20 MAHLI camera lens cap rotates into clear view; turret pauses 1 s for inspection.",
+      "FPS-20 Arm retracts to stowed pose; turret exits frame."
+    ]
+  },
+  {
+    "name": "cook_grilled_cheese_sandwich",
+    "image": "cook_grilled_cheese_sandwich.png",
+    "actions": [
+      "FPS-20 Lower heat to medium-low; add 1 tsp butter; swirl to coat.",
+      "FPS-20 Place a slice of bread in the pan; layer cheese on top; cover with a second slice.",
+      "FPS-20 Cook until the bottom is golden and cheese begins to soften (~1–2 minutes).",
+      "FPS-20 Flip the sandwich; press lightly with a spatula.",
+      "FPS-20 Cover the pan for ~20 seconds to help melt; uncover and cook until the second side is golden.",
+      "FPS-20 Remove sandwich to a board; turn off flame."
+    ]
+  }
+]

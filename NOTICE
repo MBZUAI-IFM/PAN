@@ -1,0 +1,23 @@
+PAN reference implementation
+
+This repository contains code adapted from the following projects, each
+released under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0):
+
+* Hugging Face Transformers (https://github.com/huggingface/transformers)
+  pan/qwen2_5_vl_model_patch.py patches and subclasses the Qwen2.5-VL modules.
+* Hugging Face Diffusers (https://github.com/huggingface/diffusers)
+  pan/wan_model_patch.py and pan/xdit_context_parallel.py subclass and patch
+  the Wan2.1 transformer.
+* DiffSynth-Studio (https://github.com/modelscope/DiffSynth-Studio)
+  pan/flow_match_scheduler.py is its FlowMatchScheduler with added per-frame
+  noise-level methods; pan/xdit_context_parallel.py follows its sequence-parallel
+  Wan forward pass (xdit_context_parallel.py), adapted to the Diffusers model.
+
+The model uses the following pretrained models, which are downloaded from
+Hugging Face and remain under their own licenses:
+
+* Wan2.1-T2V-14B (https://huggingface.co/Wan-AI/Wan2.1-T2V-14B-Diffusers),
+  Apache License 2.0.
+* Qwen2.5-VL-7B-Instruct (https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct),
+  Apache License 2.0.

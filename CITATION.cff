@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "PAN: A World Model for General, Actionable, and Long-Horizon World Simulation"
+type: software
+authors:
+  - name: "PAN Team, Institute of Foundation Models"
+preferred-citation:
+  type: generic
+  title: "PAN: A World Model for General, Actionable, and Long-Horizon World Simulation"
+  year: 2026
+  doi: 10.48550/arXiv.2511.09057
+  url: "https://arxiv.org/abs/2511.09057"
+  repository: "arXiv"
+  authors:
+    - name: "PAN Team"
+    - {given-names: Zihan, family-names: Liu}
+    - {given-names: Yi, family-names: Gu}
+    - {given-names: Mingkai, family-names: Deng}
+    - {given-names: Guangyi, family-names: Liu}
+    - {given-names: Zeyu, family-names: Feng}
+    - {given-names: Qiyue, family-names: Gao}
+    - {given-names: Yiyan, family-names: Hu}
+    - {given-names: Benhao, family-names: Huang}
+    - {given-names: Yichi, family-names: Yang}
+    - {given-names: Kun, family-names: Zhou}
+    - {given-names: Jiannan, family-names: Xiang}
+    - {given-names: Zhiting, family-names: Hu}
+    - {given-names: Zhengzhong, family-names: Liu}
+    - {given-names: Eric P., family-names: Xing}

@@ -1,0 +1,17 @@
+# PAN model config (matches the released checkpoint). Used by `pan rollout` only when no --checkpoint is given (fresh-init smoke test).
+# Matches the paper's Stage-2 training setup (21-latent window = 11 history +
+# 10 current, 256 VLM query tokens, 3-round history limit, linear attn3
+# fusion, causal chunk-wise attention mask).
+# When --checkpoint is provided, this yaml is ignored.
+model:
+  model_id: Wan-AI/Wan2.1-T2V-14B-Diffusers
+  model_subfolder: transformer
+  denoising_chunk_size: 10
+  denoising_chunk_count: 2
+  history_timestep: 20
+  causal: true
+  bootstrap_training: true
+  vlm_model_name_or_path: Qwen/Qwen2.5-VL-7B-Instruct
+  vlm_query_length: 256
+  vlm_history_limit: 3
+  vlm_fuse: linear
